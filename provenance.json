@@ -1,0 +1,25 @@
+{
+  "source": "Flash Eurobarometer 509: Retail Financial Services and Products",
+  "archive": "GESIS ZA7885",
+  "doi": "https://doi.org/10.4232/1.14202",
+  "version": "1.0.0",
+  "fieldwork": "2022-05-30 to 2022-06-14",
+  "input_file": "ZA7885_v1-0-0.csv",
+  "rows": 27849,
+  "columns": 192,
+  "sha256": "b599e33764a71ae9f9ad62f9f50de56e4f5b605de05285e043bb47330947dc7b",
+  "analytical_n": 12404,
+  "countries": 27,
+  "main_model": "binary Logit",
+  "benchmark": "OLS linear probability model",
+  "secondary_prediction_comparison": "KNN classifier",
+  "inference": "country-cluster standard errors; t(26); finite-sample correction",
+  "weights": "w1 for descriptives only; unweighted models and prediction metrics",
+  "split_seed": 20261207,
+  "cv_seed": 20261208,
+  "verification": {
+    "author_run": "Author-supplied console confirms complete execution on 12 December 2026. This minimal archive contains no precomputed outputs."
+  },
+  "terms": "Original GESIS access conditions continue to apply; this file does not grant redistribution rights.",
+  "figures": "ROC and calibration use the three models on the shared held-out respondents."
+}
